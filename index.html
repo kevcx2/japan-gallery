@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan — June 24 – July 6, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --paper: #f7f3ed;
+  --accent: #c2432d;
+  --accent-light: #e8d5cf;
+  --sage: #6a7d5e;
+  --sage-light: #e8ede4;
+  --gold: #b8923e;
+  --gold-light: #f0e6d0;
+  --blue: #4a6a8a;
+  --blue-light: #dce5ed;
+  --muted: #6b6560;
+  --border: #d6cfc6;
+  --card: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ====== HERO ====== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 24px;
+  background: #1a1a1a;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(194,67,45,0.2) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(184,146,62,0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(74,106,138,0.1) 0%, transparent 60%);
+  animation: heroGlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes heroGlow {
+  0% { opacity: 0.7; }
+  100% { opacity: 1; }
+}
+
+.hero-kanji {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(100px, 20vw, 280px);
+  color: rgba(255,255,255,0.03);
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  letter-spacing: 0.15em;
+  white-space: nowrap;
+}
+
+.hero-label {
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 28px;
+  position: relative;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 8vw, 90px);
+  color: #fff;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.hero-sub {
+  font-size: 17px;
+  color: rgba(255,255,255,0.45);
+  max-width: 520px;
+  margin-bottom: 48px;
+  position: relative;
+  line-height: 1.8;
+}
+
+.hero-route {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.hero-route-stop {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.hero-route-arrow {
+  color: var(--accent);
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+.hero-dates {
+  display: flex;
+  gap: 40px;
+  position: relative;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero-date-block { text-align: center; }
+
+.hero-date-block span:first-child {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 4px;
+}
+
+.hero-date-block span:last-child {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  color: rgba(255,255,255,0.75);
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,0.2);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(6px); }
+}
+
+/* ====== ROUTE MAP ====== */
+.route-map-section {
+  padding: 80px 24px 60px;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(26px, 4vw, 40px);
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 550px;
+  margin: 0 auto 40px;
+}
+
+.route-map-frame {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+  border: 1px solid var(--border);
+}
+
+.route-map-frame iframe {
+  width: 100%;
+  height: 450px;
+  border: 0;
+  display: block;
+}
+
+/* ====== OVERVIEW STATS ====== */
+.stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  max-width: 800px;
+  margin: 0 auto 60px;
+  padding: 0 24px;
+}
+
+.stat-pill {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stat-pill .num {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.stat-pill .label {
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+/* ====== DESTINATION SECTIONS ====== */
+.destination {
+  position: relative;
+}
+
+.dest-hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  overflow: hidden;
+}
+
+.dest-hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 200px;
+  background: linear-gradient(to top, var(--paper), transparent);
+  pointer-events: none;
+}
+
+.dest-hero-kyoto {
+  background: linear-gradient(170deg, #2d1f1a 0%, #4a2d24 30%, #6b3a2a 60%, #3d2820 100%);
+}
+
+.dest-hero-kanazawa {
+  background: linear-gradient(170deg, #1a2d25 0%, #2a4a3d 30%, #1f3d30 60%, #1a2d25 100%);
+}
+
+.dest-hero-alps {
+  background: linear-gradient(170deg, #1a2a3d 0%, #2d4a6b 30%, #3a5a7a 60%, #1a2a3d 100%);
+}
+
+.dest-hero-tokyo {
+  background: linear-gradient(170deg, #2d1a3d 0%, #4a2d6b 30%, #3d2060 60%, #1a1a2d 100%);
+}
+
+.dest-hero-xgames {
+  background: linear-gradient(170deg, #1a1a1a 0%, #2d2d2d 30%, #1a1a1a 60%, #0d0d0d 100%);
+}
+
+.dest-kanji {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(60px, 12vw, 160px);
+  color: rgba(255,255,255,0.04);
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.dest-label {
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  position: relative;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.dest-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 7vw, 72px);
+  color: #fff;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.dest-tagline {
+  font-size: 16px;
+  color: rgba(255,255,255,0.4);
+  position: relative;
+  max-width: 500px;
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.dest-days-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 50px;
+  padding: 8px 20px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+/* ====== MAP + GALLERY STRIP ====== */
+.location-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  max-width: 1200px;
+  margin: -40px auto 0;
+  position: relative;
+  z-index: 2;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  border: 1px solid var(--border);
+}
+
+.location-strip iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  border: 0;
+  display: block;
+}
+
+.location-strip-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.gallery-cell {
+  position: relative;
+  overflow: hidden;
+  min-height: 175px;
+}
+
+.gallery-cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery-cell:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-cell-label {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 24px 16px 12px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .location-strip {
+    grid-template-columns: 1fr;
+    margin: -20px 16px 0;
+  }
+  .location-strip iframe { min-height: 280px; }
+}
+
+/* ====== DAY CONTENT ====== */
+.days-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 24px 40px;
+}
+
+.day-section {
+  margin-bottom: 56px;
+}
+
+.day-header-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.day-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.day-meta {
+  flex: 1;
+}
+
+.day-meta h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.day-meta .date {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.day-location-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--sage);
+  background: var(--sage-light);
+  padding: 4px 12px;
+  border-radius: 50px;
+}
+
+/* Activity Cards */
+.activity-card {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 0;
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.activity-card:hover {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.activity-card-inner {
+  padding: 24px;
+}
+
+.activity-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.activity-card-header h4 {
+  font-size: 15px;
+  font-weight: 700;
+  flex: 1;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 50px;
+  flex-shrink: 0;
+}
+
+.tag-food { background: var(--gold-light); color: var(--gold); }
+.tag-culture { background: var(--accent-light); color: var(--accent); }
+.tag-nature { background: var(--sage-light); color: var(--sage); }
+.tag-workshop { background: var(--blue-light); color: var(--blue); }
+.tag-xgames { background: #1a1a1a; color: #fff; }
+.tag-nightlife { background: #f0e0f5; color: #8a4a8a; }
+.tag-travel { background: #e0eaf0; color: #4a6080; }
+.tag-splurge { background: var(--accent); color: #fff; }
+
+.activity-card p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+/* Card with embedded map */
+.activity-card-map {
+  border-top: 1px solid var(--border);
+  margin-top: 16px;
+}
+
+.activity-card-map iframe {
+  width: 100%;
+  height: 200px;
+  border: 0;
+  display: block;
+}
+
+/* Tip boxes */
+.tip-box {
+  background: var(--gold-light);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 14px 14px 0;
+  padding: 18px 22px;
+  font-size: 13px;
+  color: var(--ink);
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
+.tip-box strong { color: var(--gold); }
+
+/* Hotel Cards */
+.hotel-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  transition: box-shadow 0.3s ease;
+}
+
+.hotel-card:hover {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.hotel-card-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.hotel-card-info {
+  padding: 24px;
+}
+
+.hotel-card-info .hotel-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hotel-card-info h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.hotel-card-info p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.hotel-card-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .hotel-card-top { grid-template-columns: 1fr; }
+  .hotel-card-map iframe { min-height: 180px; }
+}
+
+/* ====== FOOD HIGHLIGHTS ====== */
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 20px 0 40px;
+}
+
+.food-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.food-item:hover { transform: translateY(-3px); }
+
+.food-emoji {
+  font-size: 32px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.food-item h5 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.food-item p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ====== PANORAMA EMBED ====== */
+.panorama-section {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  padding: 0 24px;
+}
+
+.panorama-frame {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+  border: 1px solid var(--border);
+  position: relative;
+}
+
+.panorama-frame iframe {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  display: block;
+}
+
+.panorama-caption {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 40px 24px 16px;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* ====== PRACTICAL INFO ====== */
+.practical-section {
+  padding: 80px 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-top: 1px solid var(--border);
+}
+
+.practical-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.practical-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 24px;
+  transition: transform 0.3s ease;
+}
+
+.practical-card:hover { transform: translateY(-2px); }
+
+.practical-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+.practical-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.practical-card li {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 6px 0;
+  border-bottom: 1px solid #f0ebe4;
+  line-height: 1.65;
+}
+
+.practical-card li:last-child { border-bottom: none; }
+.practical-card li strong { color: var(--ink); }
+
+/* ====== LINKS ====== */
+a.poi-link {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-light);
+  transition: border-color 0.2s ease, color 0.2s ease;
+  font-weight: 600;
+}
+
+a.poi-link:hover {
+  border-color: var(--accent);
+  color: #a33520;
+}
+
+.activity-card a.poi-link { font-weight: 600; }
+
+a.hotel-link {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--accent);
+  transition: color 0.2s ease;
+}
+
+a.hotel-link:hover { color: var(--accent); }
+
+.ext-icon {
+  display: inline-block;
+  font-size: 10px;
+  margin-left: 3px;
+  opacity: 0.5;
+  vertical-align: super;
+}
+
+/* ====== FOOTER ====== */
+.footer {
+  text-align: center;
+  padding: 60px 24px 80px;
+  border-top: 1px solid var(--border);
+}
+
+.footer .jp {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 28px;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ====== DIVIDER ====== */
+.section-divider {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-divider hr {
+  border: none;
+  height: 1px;
+  background: var(--border);
+}
+
+/* ====== TRAVEL CONNECTOR ====== */
+.travel-connector {
+  text-align: center;
+  padding: 48px 24px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.travel-connector-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+  opacity: 0.4;
+}
+
+.travel-connector p {
+  font-size: 14px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ====== INLINE MAP ROW ====== */
+.map-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.map-row-single {
+  grid-template-columns: 1fr;
+}
+
+.map-cell {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.map-cell iframe {
+  width: 100%;
+  height: 220px;
+  border: 0;
+  display: block;
+}
+
+.map-cell-label {
+  padding: 10px 16px;
+  background: var(--card);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  border-top: 1px solid var(--border);
+}
+
+.map-cell-label span {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 11px;
+  display: block;
+  margin-top: 2px;
+}
+
+@media (max-width: 600px) {
+  .map-row { grid-template-columns: 1fr; }
+}
+
+/* ====== MINI GALLERY ====== */
+.mini-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.mini-gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+
+.mini-gallery-item iframe {
+  width: 100%;
+  height: 180px;
+  border: 0;
+  display: block;
+}
+
+.mini-gallery-item .caption {
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+  .mini-gallery { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ========== HERO ========== -->
+<div class="hero">
+  <div class="hero-kanji">日本旅</div>
+  <div class="hero-label">A Curated Journey</div>
+  <h1>Japan</h1>
+  <p class="hero-sub">Kyoto. Japanese Alps. Tokyo. X Games.<br>Four friends. Twelve days. Zero tourist traps.</p>
+  <div class="hero-route">
+    <span class="hero-route-stop">Kyoto</span>
+    <span class="hero-route-arrow">&#10140;</span>
+    <span class="hero-route-stop">Kanazawa</span>
+    <span class="hero-route-arrow">&#10140;</span>
+    <span class="hero-route-stop">Takayama</span>
+    <span class="hero-route-arrow">&#10140;</span>
+    <span class="hero-route-stop">Tokyo</span>
+  </div>
+  <div class="hero-dates">
+    <div class="hero-date-block">
+      <span>Depart</span>
+      <span>June 24, 2026</span>
+    </div>
+    <div class="hero-date-block">
+      <span>Return</span>
+      <span>July 6, 2026</span>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll to explore &#8595;</div>
+</div>
+
+<!-- ========== ROUTE MAP ========== -->
+<div class="route-map-section">
+  <h2 class="section-title">The Route</h2>
+  <p class="section-subtitle">Three home bases, zero rushed mornings. Kyoto's temples and backstreets, the Japanese Alps, and Tokyo's electric energy.</p>
+
+  <div class="stats-row">
+    <div class="stat-pill"><span class="num">12</span><span class="label">Days</span></div>
+    <div class="stat-pill"><span class="num">3</span><span class="label">Cities</span></div>
+    <div class="stat-pill"><span class="num">2</span><span class="label">Workshops</span></div>
+    <div class="stat-pill"><span class="num">1</span><span class="label">Ryokan</span></div>
+  </div>
+
+  <div class="route-map-frame">
+    <iframe src="https://www.google.com/maps?q=Japan&ll=35.5,137.0&z=6&output=embed" loading="lazy"></iframe>
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- ==================== KYOTO ==================================== -->
+<!-- ================================================================ -->
+<div class="destination">
+  <div class="dest-hero dest-hero-kyoto">
+    <div class="dest-kanji">京都</div>
+    <div class="dest-label">First Stop</div>
+    <h2 class="dest-name">Kyoto</h2>
+    <p class="dest-tagline">Ancient temples, hidden backstreets, sake at dawn, kaiseki at dusk. The Japan you came for.</p>
+    <div class="dest-days-badge">Days 1–4 &nbsp;&#183;&nbsp; June 24–27</div>
+  </div>
+
+  <!-- MAP + GALLERY STRIP -->
+  <div class="location-strip">
+    <iframe src="https://www.google.com/maps?q=Kyoto,+Japan&t=k&z=13&output=embed" loading="lazy"></iframe>
+    <div class="location-strip-gallery">
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #c2432d22, #b8923e22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#9961;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Pontocho Alley</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Lantern-lit riverside dining</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #7a8c6e22, #4a6a8a22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127862;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Fushimi Sake District</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Morning tastings, canal walks</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #b8923e22, #c2432d22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#128298;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Knife Workshop</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Forge your own blade</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #4a6a8a22, #7a8c6e22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127983;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Tofuku-ji Temple</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Zen gardens, no crowds</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="days-container">
+
+    <!-- DAY 1 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">1</div>
+        <div class="day-meta">
+          <h3>Arrive Osaka, Settle Into Kyoto</h3>
+          <span class="date">Wednesday, June 24</span>
+        </div>
+        <span class="day-location-chip">Osaka &rarr; Kyoto</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Kansai Airport &rarr; Kyoto via Haruka Express</h4>
+            <span class="tag tag-travel">Travel</span>
+          </div>
+          <p>Fly into Osaka's Kansai Airport and take the <a href="https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/" target="_blank" class="poi-link">Haruka Express</a> directly to Kyoto (~75 min). Check into your hotel in the Kawaramachi or Gion area — walkable, full of life, not the "tour bus" part of town.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: <a href="https://pontocho.org/" target="_blank" class="poi-link">Pontocho Alley</a><span class="ext-icon">&#8599;</span></h4>
+            <span class="tag tag-food">Food + Drink</span>
+          </div>
+          <p>A narrow lantern-lit street along the Kamogawa River lined with tiny restaurants. Grab dinner at a counter-seat izakaya — point at what looks good, order a cold Asahi, and ease into it.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Pontocho+Alley,+Kyoto,+Japan&t=k&z=17&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- HOTEL CARD -->
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Where to Stay</div>
+            <h4><a href="https://www.uds-hotels.com/en/anteroom/kyoto/" target="_blank" class="hotel-link">Hotel Anteroom Kyoto</a><span class="ext-icon">&#8599;</span></h4>
+            <p>Design-forward, mid-range, and outside the generic tourist cluster. A converted warehouse with gallery space and a cool, local vibe. Art installations in the lobby.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=Hotel+Anteroom+Kyoto&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Alternative</div>
+            <h4><a href="https://goodnaturehotels.com/" target="_blank" class="hotel-link">GOOD NATURE HOTEL</a><span class="ext-icon">&#8599;</span></h4>
+            <p>Eco-luxury in the Shijo-Kawaramachi area. Rooftop garden, organic restaurant, and steps from Kyoto's best walking streets. Book two rooms for the group.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=GOOD+NATURE+HOTEL+Kyoto&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 2 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">2</div>
+        <div class="day-meta">
+          <h3>Deep South &amp; East Kyoto</h3>
+          <span class="date">Thursday, June 25</span>
+        </div>
+        <span class="day-location-chip">Kyoto</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Morning: <a href="https://www.gekkeikan.com/museum/" target="_blank" class="poi-link">Fushimi Sake District</a><span class="ext-icon">&#8599;</span></h4>
+            <span class="tag tag-food">Food + Drink</span>
+          </div>
+          <p>Skip the main Fushimi Inari gates (packed by 9am) and instead explore Kyoto's brewing heartland. Visit <a href="https://www.gekkeikan.com/museum/" target="_blank" class="poi-link">Gekkeikan Okura Sake Museum</a> for a tasting and walk through the canal-lined streets. Then head to a standing sake bar for a morning flight — totally normal here.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Gekkeikan+Okura+Sake+Museum,+Kyoto&t=k&z=16&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Afternoon: <a href="https://renewal.tofukuji.jp/english/index.html" target="_blank" class="poi-link">Tofuku-ji</a><span class="ext-icon">&#8599;</span> &amp; Higashiyama</h4>
+            <span class="tag tag-culture">Culture</span>
+          </div>
+          <p>Tofuku-ji has one of Kyoto's most stunning Zen gardens and is dramatically less crowded than Kinkaku-ji. Wind through the Higashiyama backstreets — ceramic shops, old machiya townhouses, and quiet alleyways. End at Kiyomizu area from the back streets.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Tofukuji+Temple,+Kyoto&t=k&z=16&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Gion Kaiseki Dinner</h4>
+            <span class="tag tag-splurge">Splurge Meal</span>
+          </div>
+          <p>Your first splurge dinner: a small kaiseki restaurant in Gion. 8-10 courses, seasonal ingredients, counter seating. Look at <a href="http://kyotonanba.com/" target="_blank" class="poi-link">Gion Nanba</a> or <a href="https://kikunoi.jp/en/" target="_blank" class="poi-link">Kikunoi Roan</a> — serious about their craft. Budget ~&yen;12,000–15,000/person (~$80–100 USD).</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Gion+District,+Kyoto,+Japan&t=k&z=16&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 3 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">3</div>
+        <div class="day-meta">
+          <h3>Craft Day</h3>
+          <span class="date">Friday, June 26</span>
+        </div>
+        <span class="day-location-chip">Kyoto</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Morning: <a href="https://ateliernin.com/" target="_blank" class="poi-link">Knife-Making Workshop</a><span class="ext-icon">&#8599;</span></h4>
+            <span class="tag tag-workshop">Workshop</span>
+          </div>
+          <p>Book a blacksmith knife-forging experience. You'll hammer, shape, and sharpen your own blade from raw steel under a real blacksmith's guidance (~3-4 hours). All four of you walk out with a handmade knife — an incredible souvenir.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Afternoon: <a href="https://www.kyoto-nishiki.or.jp/en/" target="_blank" class="poi-link">Nishiki Market</a><span class="ext-icon">&#8599;</span> &amp; Teramachi</h4>
+            <span class="tag tag-food">Food</span>
+          </div>
+          <p>Walk through Nishiki Market for the food stalls tucked in the back. Try dashimaki tamago (rolled omelette), pickled vegetables, and mochi fresh off the grill. Browse Teramachi for Japanese stationery, incense, and vintage finds.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Nishiki+Market,+Kyoto,+Japan&t=k&z=17&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Kawayuka Riverside Dining</h4>
+            <span class="tag tag-nightlife">Nightlife</span>
+          </div>
+          <p>In late June, Kyoto restaurants set up kawayuka — open-air dining platforms over the Kamogawa River. Grab drinks and small plates on the water. The summer breeze off the river is the best AC you'll find.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Kamogawa+River+Dining,+Kyoto&t=k&z=16&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 4 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">4</div>
+        <div class="day-meta">
+          <h3>Day Trip: Nara or Uji</h3>
+          <span class="date">Saturday, June 27</span>
+        </div>
+        <span class="day-location-chip">Day Trip</span>
+      </div>
+
+      <div class="map-row">
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Kasuga+Taisha,+Nara,+Japan&t=k&z=15&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Option A: Nara<span>Deer park, Kasuga Taisha lanterns, Naramachi backstreets</span></div>
+        </div>
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Uji,+Kyoto,+Japan&t=k&z=14&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Option B: Uji<span>Matcha capital of Japan, tea farms, Uji River walks</span></div>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Option A: Nara — Beyond the Deer Park</h4>
+            <span class="tag tag-nature">Nature + Culture</span>
+          </div>
+          <p>Go deeper than the deer park. Walk the forested path to <a href="https://www.kasugataisha.or.jp/en/about_en/" target="_blank" class="poi-link">Kasuga Taisha</a> (thousands of stone lanterns, almost no crowds on the back trails). Then visit <a href="https://www.visitnara.jp/destinations/area/naramachi/" target="_blank" class="poi-link">Naramachi</a>, a preserved merchant district with tiny caf&eacute;s, craft shops, and a vibe that feels genuinely local.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Option B: Uji — Tea Country</h4>
+            <span class="tag tag-food">Food + Culture</span>
+          </div>
+          <p>Just 20 min from Kyoto by train, Uji is the matcha capital of Japan. Visit a tea farm, see the <a href="https://www.byodoin.or.jp/en/" target="_blank" class="poi-link">Byodoin Temple</a>, do a stone-ground matcha experience, walk along the Uji River, and eat matcha everything (soba, soft serve, dango). Way less touristy and genuinely beautiful.</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end days-container -->
+</div><!-- end destination Kyoto -->
+
+
+<!-- ================================================================ -->
+<!-- ==================== KANAZAWA ================================= -->
+<!-- ================================================================ -->
+<div class="destination">
+  <div class="dest-hero dest-hero-kanazawa">
+    <div class="dest-kanji">金沢</div>
+    <div class="dest-label">Second Stop</div>
+    <h2 class="dest-name">Kanazawa</h2>
+    <p class="dest-tagline">Little Kyoto with a fraction of the crowds. Gold leaf, world-class gardens, and the freshest seafood on the Sea of Japan.</p>
+    <div class="dest-days-badge">Days 5–6 &nbsp;&#183;&nbsp; June 28–29</div>
+  </div>
+
+  <div class="location-strip">
+    <iframe src="https://www.google.com/maps?q=Kanazawa,+Ishikawa,+Japan&t=k&z=13&output=embed" loading="lazy"></iframe>
+    <div class="location-strip-gallery">
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #2a4a3d33, #b8923e22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127795;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Kenrokuen Garden</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">One of Japan's top three</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #b8923e33, #c2432d22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#10024;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Gold Leaf Workshop</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">99% of Japan's gold leaf</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #4a6a8a33, #7a8c6e22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127909;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">21st Century Museum</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">World-class contemporary art</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #c2432d22, #4a6a8a22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127843;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Omicho Market</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Sea of Japan's freshest catch</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="days-container">
+
+    <!-- DAY 5 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">5</div>
+        <div class="day-meta">
+          <h3>Kyoto &rarr; Kanazawa</h3>
+          <span class="date">Sunday, June 28</span>
+        </div>
+        <span class="day-location-chip">Travel Day</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Thunderbird Express (~2.5 hrs)</h4>
+            <span class="tag tag-travel">Travel</span>
+          </div>
+          <p>Take the JR Thunderbird limited express from Kyoto to Kanazawa. Arrive and wander the <a href="https://visitkanazawa.jp/en/attractions/detail_10195.html" target="_blank" class="poi-link">Nagamachi Samurai District</a> — preserved residences, earthen walls, and water channels. The real deal, not a reconstruction.</p>
+        </div>
+      </div>
+
+      <div class="map-row">
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Nagamachi+Samurai+District,+Kanazawa&t=k&z=16&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Nagamachi Samurai District<span>Preserved samurai residences and earthen walls</span></div>
+        </div>
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Higashi+Chaya+District,+Kanazawa&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Higashi Chaya District<span>Geisha quarter — stunning at dusk</span></div>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Omicho Market &amp; Higashi Chaya</h4>
+            <span class="tag tag-food">Food</span>
+          </div>
+          <p>Kanazawa sits right on the Sea of Japan — the seafood rivals Tokyo at a fraction of the price. Hit <a href="https://ohmicho-ichiba.com/" target="_blank" class="poi-link">Omicho Market</a> for a sashimi bowl, then walk <a href="https://visitkanazawa.jp/en/attractions/detail_10212.html" target="_blank" class="poi-link">Higashi Chaya</a> (geisha district) at dusk when the lanterns come on.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Omicho+Market,+Kanazawa,+Japan&t=k&z=17&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Where to Stay</div>
+            <h4><a href="https://visitkanazawa.jp/en/accommodations/detail_40011.html" target="_blank" class="hotel-link">KUMU Kanazawa</a><span class="ext-icon">&#8599;</span></h4>
+            <p>A design hotel in a renovated traditional building. Central, walkable, and dripping with personality. The common areas mix Japanese craft with modern minimalism.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=KUMU+Kanazawa+hotel&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Alternative</div>
+            <h4><a href="https://www.hnkanazawa.jp/en/" target="_blank" class="hotel-link">Hotel Nikko Kanazawa</a><span class="ext-icon">&#8599;</span></h4>
+            <p>Reliable full-service hotel right by the station. Great views from upper floors, solid breakfast buffet, and easy access to buses and trains.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=Hotel+Nikko+Kanazawa&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 6 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">6</div>
+        <div class="day-meta">
+          <h3>Full Day in Kanazawa</h3>
+          <span class="date">Monday, June 29</span>
+        </div>
+        <span class="day-location-chip">Kanazawa</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Morning: <a href="https://visitkanazawa.jp/en/attractions/detail_10106.html" target="_blank" class="poi-link">Kenrokuen Garden</a><span class="ext-icon">&#8599;</span> (opens 7am)</h4>
+            <span class="tag tag-nature">Nature</span>
+          </div>
+          <p>Get there before the tour buses — one of Japan's top three gardens and it earns it. Then head to <a href="https://goldleaf-sakuda.jp/en/" target="_blank" class="poi-link">Sakuda Gold Leaf</a> to make your own gold-leaf chopsticks or decorative item. Kanazawa produces 99% of Japan's gold leaf.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Kenrokuen+Garden,+Kanazawa,+Japan&t=k&z=16&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="mini-gallery">
+        <div class="mini-gallery-item">
+          <iframe src="https://www.google.com/maps?q=21st+Century+Museum+of+Contemporary+Art,+Kanazawa&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="caption">21st Century Museum</div>
+        </div>
+        <div class="mini-gallery-item">
+          <iframe src="https://www.google.com/maps?q=D.T.+Suzuki+Museum,+Kanazawa&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="caption">D.T. Suzuki Museum</div>
+        </div>
+        <div class="mini-gallery-item">
+          <iframe src="https://www.google.com/maps?q=Katamachi,+Kanazawa,+Japan&t=k&z=16&output=embed" loading="lazy"></iframe>
+          <div class="caption">Katamachi Nightlife</div>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Afternoon: Art Museums</h4>
+            <span class="tag tag-culture">Culture</span>
+          </div>
+          <p>The <a href="https://www.kanazawa21.jp/en/" target="_blank" class="poi-link">21st Century Museum</a> is world-class — don't miss Leandro Erlich's "Swimming Pool" installation. Then the D.T. Suzuki Museum, a meditative space with a reflecting pool courtyard worth the visit alone.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Izakaya Hopping in Katamachi</h4>
+            <span class="tag tag-nightlife">Nightlife</span>
+          </div>
+          <p>Order nodoguro (blackthroat sea perch) grilled with salt — a local delicacy. Pair with Tedorigawa sake. Hop between 2-3 small spots and eat like royalty for very reasonable prices.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- ==================== JAPANESE ALPS ============================= -->
+<!-- ================================================================ -->
+<div class="destination">
+  <div class="dest-hero dest-hero-alps">
+    <div class="dest-kanji">飛騨</div>
+    <div class="dest-label">Third Stop</div>
+    <h2 class="dest-name">Japanese Alps</h2>
+    <p class="dest-tagline">UNESCO villages, mountain ryokans, Hida beef, and the kind of quiet that resets your entire nervous system.</p>
+    <div class="dest-days-badge">Days 7–9 &nbsp;&#183;&nbsp; June 30 – July 2</div>
+  </div>
+
+  <div class="location-strip">
+    <iframe src="https://www.google.com/maps?q=Takayama,+Gifu,+Japan&t=k&z=12&output=embed" loading="lazy"></iframe>
+    <div class="location-strip-gallery">
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #2d4a6b33, #1a2a3d33); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127968;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Shirakawa-go</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">UNESCO thatched-roof village</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #b8923e22, #c2432d22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#9832;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Ryokan &amp; Onsen</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Core memory Japan experience</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #c2432d22, #b8923e22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#129385;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Hida Beef</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Better than Kobe, locals say</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #7a8c6e22, #2d4a6b22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#9968;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Alpine Trails</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Temples in the misty hills</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="days-container">
+
+    <!-- DAY 7 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">7</div>
+        <div class="day-meta">
+          <h3>Kanazawa &rarr; Shirakawa-go &rarr; Takayama</h3>
+          <span class="date">Tuesday, June 30</span>
+        </div>
+        <span class="day-location-chip">Scenic Transfer</span>
+      </div>
+
+      <div class="panorama-section" style="padding: 0; margin: 0 0 24px;">
+        <div class="panorama-frame" style="box-shadow: none; border-radius: 14px;">
+          <iframe src="https://www.google.com/maps?q=Shirakawa-go,+Gifu,+Japan&t=k&z=15&output=embed" loading="lazy" style="height:300px;"></iframe>
+          <div class="panorama-caption">Shirakawa-go — UNESCO World Heritage Village</div>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Midday Stop: Shirakawa-go</h4>
+            <span class="tag tag-nature">Nature + Culture</span>
+          </div>
+          <p>Take the Nohi Bus from Kanazawa, stopping at <a href="https://www.vill.shirakawa.lg.jp/en/" target="_blank" class="poi-link">Shirakawa-go</a> for 2-3 hours. Walk through the village, head up to the observation point for the classic view, and grab Hida beef buns for lunch. Then continue to Takayama (~1 hour). The landscape shift into the Alps is dramatic.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Ryokan Check-In</h4>
+            <span class="tag tag-splurge">Splurge Experience</span>
+          </div>
+          <p>Your one ryokan night. Check into a traditional inn, change into a yukata, soak in the onsen, then sit down for multi-course kaiseki dinner included with your stay. This is one of those "core memory" Japan experiences.</p>
+        </div>
+      </div>
+
+      <div class="tip-box">
+        <strong>Onsen note:</strong> Onsens are traditionally nude and separated by gender. It's a deeply relaxing experience — just go with it. Your ryokan will have private ones too if you prefer.
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Ryokan Stay</div>
+            <h4><a href="https://oyado-koto-no-yume.hotel-rn.com/" target="_blank" class="hotel-link">Oyado Koto no Yume</a><span class="ext-icon">&#8599;</span></h4>
+            <p>Traditional elegance in the heart of Takayama. Tatami rooms, seasonal kaiseki dinner, private onsen baths, and the kind of hospitality that makes you never want to leave.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=Oyado+Koto+no+Yume,+Takayama&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Alternative</div>
+            <h4><a href="https://hidatei-hanaougi-takayama.h-rez.com/" target="_blank" class="hotel-link">Hidatei Hanaogi</a><span class="ext-icon">&#8599;</span></h4>
+            <p>Upscale ryokan with stunning garden views. Each room has its own style. The outdoor rotenburo (open-air bath) looking out at the mountains is unforgettable.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=Hidatei+Hanaogi,+Takayama&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 8 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">8</div>
+        <div class="day-meta">
+          <h3>Takayama: Old Town &amp; Hida Beef</h3>
+          <span class="date">Wednesday, July 1</span>
+        </div>
+        <span class="day-location-chip">Takayama</span>
+      </div>
+
+      <div class="map-row">
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Miyagawa+Morning+Market,+Takayama&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Miyagawa Morning Market<span>Local farmers, pickles, crafts along the river</span></div>
+        </div>
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Sanmachi+Suji,+Takayama,+Japan&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Sanmachi Suji<span>Edo-period merchant streets, sake breweries</span></div>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Morning: Market &amp; Old Town</h4>
+            <span class="tag tag-food">Food + Culture</span>
+          </div>
+          <p>Wake up early for <a href="https://www.asaichi.net/language/english.html" target="_blank" class="poi-link">Miyagawa Morning Market</a> along the river. Then wander <a href="https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000153.html" target="_blank" class="poi-link">Sanmachi Suji</a> — preserved Edo-period streets. Pop into sake breweries (look for the sugidama cedar balls). Most offer tastings for free or &yen;200–500 (~$1.30–3.30 USD).</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Lunch: Hida Beef</h4>
+            <span class="tag tag-food">Food</span>
+          </div>
+          <p>The region's answer to Kobe, and many locals say it's better. Try it as sushi (yes, beef sushi), grilled on a hoba miso leaf, or at a teppanyaki counter. This is a must.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Chuka Soba &amp; Sake</h4>
+            <span class="tag tag-food">Food</span>
+          </div>
+          <p>Takayama has its own ramen style — "chuka soba" with curly noodles in a clean soy broth. Hit Masago Soba or Tsuzumi Soba, then end the night at an old-town sake bar. The pace here is wonderfully slow.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 9 - TRANSITION -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">9</div>
+        <div class="day-meta">
+          <h3>Morning Hike, Then Tokyo</h3>
+          <span class="date">Thursday, July 2</span>
+        </div>
+        <span class="day-location-chip">Takayama &rarr; Tokyo</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Morning: Higashiyama Walking Course</h4>
+            <span class="tag tag-nature">Nature</span>
+          </div>
+          <p>A peaceful 3.5 km trail past 13 temples and shrines through the forested hills. Takes about 60-90 minutes, barely any other people. A beautiful, cool morning activity before the heat.</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Higashiyama+Walking+Course,+Takayama&t=k&z=15&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="travel-connector">
+        <div class="travel-connector-icon">&#128644;</div>
+        <p>JR Hida Express to Nagoya (~2.5 hrs) &rarr; Shinkansen to Tokyo (~1.5 hrs)</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- ==================== TOKYO ==================================== -->
+<!-- ================================================================ -->
+<div class="destination">
+  <div class="dest-hero dest-hero-tokyo">
+    <div class="dest-kanji">東京</div>
+    <div class="dest-label">Final City</div>
+    <h2 class="dest-name">Tokyo</h2>
+    <p class="dest-tagline">Neon and silence. The world's best food city. Shimokitazawa vinyl bars, Tsukiji dawn, omakase at dusk, and X Games to close it out.</p>
+    <div class="dest-days-badge">Days 9–12 &nbsp;&#183;&nbsp; July 2–5</div>
+  </div>
+
+  <div class="location-strip">
+    <iframe src="https://www.google.com/maps?q=Tokyo,+Japan&t=k&z=12&output=embed" loading="lazy"></iframe>
+    <div class="location-strip-gallery">
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #4a2d6b33, #1a1a2d33); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127926;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Shimokitazawa</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Vinyl bars, indie caf&eacute;s, live music</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #c2432d22, #b8923e22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127843;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Tsukiji Market</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Dawn sushi, fresh uni, tuna skewers</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #b8923e33, #4a2d6b22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127860;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">Omakase Sushi</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Splurge dinner #2</div>
+        </div>
+      </div>
+      <div class="gallery-cell" style="background: linear-gradient(135deg, #1a1a1a44, #c2432d22); display:flex; align-items:center; justify-content:center;">
+        <div style="text-align:center; padding:16px;">
+          <div style="font-size:36px; margin-bottom:8px;">&#127938;</div>
+          <div style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:600;">X Games Japan</div>
+          <div style="font-size:10px; color:var(--muted); margin-top:4px;">Skate, BMX, Moto X finals</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="days-container">
+
+    <!-- DAY 9 (evening) -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">9</div>
+        <div class="day-meta">
+          <h3>Arrive Tokyo, First Night Out</h3>
+          <span class="date">Thursday, July 2 (evening)</span>
+        </div>
+        <span class="day-location-chip">Tokyo</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Shimokitazawa or Golden Gai</h4>
+            <span class="tag tag-nightlife">Nightlife</span>
+          </div>
+          <p>In Shimokitazawa, bar-hop the tiny standing bars and live music joints. Or take the train to Shinjuku's <a href="https://www.gotokyo.org/en/spot/62/index.html" target="_blank" class="poi-link">Golden Gai</a> — a grid of ~200 micro-bars, each seating 6-8 people. Look for ones with no English signs. Order a highball and chat with the bartender.</p>
+        </div>
+      </div>
+
+      <div class="map-row">
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Shimokitazawa,+Tokyo,+Japan&t=k&z=16&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Shimokitazawa<span>Tokyo's coolest neighborhood: vintage, music, indie</span></div>
+        </div>
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Golden+Gai,+Shinjuku,+Tokyo&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Golden Gai<span>200 micro-bars in a grid of narrow alleys</span></div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Where to Stay</div>
+            <h4><a href="https://mustardhotel.com/shimokitazawa/" target="_blank" class="hotel-link">MUSTARD HOTEL Shimokitazawa</a><span class="ext-icon">&#8599;</span></h4>
+            <p>Design-forward boutique in the heart of Shimokitazawa. Clean lines, great common areas, steps from everything. Feels like staying at a friend's very cool apartment.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=MUSTARD+HOTEL+Shimokitazawa&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="hotel-card-top">
+          <div class="hotel-card-info">
+            <div class="hotel-label">Alternative</div>
+            <h4><a href="https://trunk-hotel.com/" target="_blank" class="hotel-link">TRUNK(HOTEL) Shibuya</a><span class="ext-icon">&#8599;</span></h4>
+            <p>Socially conscious boutique hotel in Shibuya. The lobby lounge is a scene. Rooftop terrace. Mid-range pricing for a neighborhood with serious personality.</p>
+          </div>
+          <div class="hotel-card-map">
+            <iframe src="https://www.google.com/maps?q=TRUNK+HOTEL+Shibuya+Tokyo&t=k&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 10 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">10</div>
+        <div class="day-meta">
+          <h3>Tokyo Exploration Day</h3>
+          <span class="date">Friday, July 3</span>
+        </div>
+        <span class="day-location-chip">Tokyo</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Morning: Tsukiji Outer Market &amp; Ginza</h4>
+            <span class="tag tag-food">Food</span>
+          </div>
+          <p>Start early at <a href="https://www.tsukiji.or.jp/english/" target="_blank" class="poi-link">Tsukiji Outer Market</a> — still thriving and very local. Eat tamagoyaki, fresh uni, and tuna skewers for breakfast. Then walk through Ginza for architecture and people-watching. Pop into the <a href="https://www.ito-ya.co.jp/ext/lang/en/index.html" target="_blank" class="poi-link">Itoya</a> stationery building (12 floors of beautiful paper goods).</p>
+        </div>
+        <div class="activity-card-map">
+          <iframe src="https://www.google.com/maps?q=Tsukiji+Outer+Market,+Tokyo&t=k&z=17&output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Afternoon: Yanaka &amp; Nezu — Old Tokyo</h4>
+            <span class="tag tag-culture">Culture</span>
+          </div>
+          <p>These districts survived the war and feel like a different city. Yanaka Ginza is a retro shopping street. <a href="https://nezu-shrine.com-place.com/" target="_blank" class="poi-link">Nezu Shrine</a> has one of Tokyo's most beautiful torii gate tunnels — like Fushimi Inari but with almost nobody there. Find a kissaten (old-school coffee shop) and soak it in.</p>
+        </div>
+      </div>
+
+      <div class="map-row">
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Yanaka+Ginza,+Tokyo,+Japan&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Yanaka Ginza<span>Retro shopping street, survived WWII</span></div>
+        </div>
+        <div class="map-cell">
+          <iframe src="https://www.google.com/maps?q=Nezu+Shrine,+Tokyo,+Japan&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="map-cell-label">Nezu Shrine<span>Hidden torii tunnel, peaceful gardens</span></div>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Omakase Sushi</h4>
+            <span class="tag tag-splurge">Splurge Meal</span>
+          </div>
+          <p>Your second splurge: a proper omakase counter. Skip the famous spots (booked out, overpriced). Look at Sushi Takamitsu, Sushi Namba, or Hashimoto in Azabu-Juban. Counter seats, 15-20 pieces, direct from Toyosu Market. ~&yen;15,000–20,000/person (~$100–135 USD). Worth every yen.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- ==================== X GAMES ================================== -->
+<!-- ================================================================ -->
+<div class="destination">
+  <div class="dest-hero dest-hero-xgames">
+    <div class="dest-kanji">X</div>
+    <div class="dest-label">The Finale</div>
+    <h2 class="dest-name">X Games Japan</h2>
+    <p class="dest-tagline">Two days of skateboarding, BMX, and Moto X at Makuhari Messe. Then one last Tokyo night.</p>
+    <div class="dest-days-badge">Days 11–13 &nbsp;&#183;&nbsp; July 4–6</div>
+  </div>
+
+  <div class="panorama-section">
+    <div class="panorama-frame">
+      <iframe src="https://www.google.com/maps?q=Makuhari+Messe,+Chiba,+Japan&t=k&z=15&output=embed" loading="lazy"></iframe>
+      <div class="panorama-caption">Makuhari Messe, Chiba — X Games Japan 2026 Venue</div>
+    </div>
+  </div>
+
+  <div class="days-container">
+
+    <!-- DAY 11 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">11</div>
+        <div class="day-meta">
+          <h3>X Games Day 1</h3>
+          <span class="date">Saturday, July 4</span>
+        </div>
+        <span class="day-location-chip">Chiba / Tokyo</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4><a href="https://www.xgames.com/events/japan-2026/" target="_blank" class="poi-link">X Games</a> at <a href="https://www.m-messe.co.jp/en/" target="_blank" class="poi-link">Makuhari Messe</a><span class="ext-icon">&#8599;</span></h4>
+            <span class="tag tag-xgames">X Games</span>
+          </div>
+          <p>About 40 minutes from central Tokyo on the JR Keiyo Line. Get there early for practice sessions and scope the venue. Skateboarding, BMX, and Moto X plus live music and cultural festival elements throughout.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Evening: Chiba Beachside or Back to Tokyo</h4>
+            <span class="tag tag-nightlife">Nightlife</span>
+          </div>
+          <p>Makuhari is right on Tokyo Bay — grab dinner at a local seafood spot on the waterfront. Or head back to Tokyo and hit Shibuya/Ebisu for a proper Saturday night. The train runs late.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 12 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">12</div>
+        <div class="day-meta">
+          <h3>X Games Finals &amp; Last Night</h3>
+          <span class="date">Sunday, July 5</span>
+        </div>
+        <span class="day-location-chip">Chiba / Tokyo</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Finals Day</h4>
+            <span class="tag tag-xgames">X Games</span>
+          </div>
+          <p>The energy is completely different on finals day. This is when the biggest tricks drop and the medals are awarded. Soak it all in.</p>
+        </div>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Last Night: Your Pick</h4>
+            <span class="tag tag-nightlife">Nightlife</span>
+          </div>
+          <p>End the trip your way. A rooftop bar in Shibuya, karaoke in Kabukicho (a rite of passage), or a quiet final ramen at <a href="https://tabelog.com/en/tokyo/A1304/A130401/13044091/" target="_blank" class="poi-link">Fuunji</a> in Shinjuku — widely considered one of Tokyo's best tsukemen shops.</p>
+        </div>
+      </div>
+
+      <div class="mini-gallery">
+        <div class="mini-gallery-item">
+          <iframe src="https://www.google.com/maps?q=Shibuya+Crossing,+Tokyo&t=k&z=18&output=embed" loading="lazy"></iframe>
+          <div class="caption">Shibuya Crossing</div>
+        </div>
+        <div class="mini-gallery-item">
+          <iframe src="https://www.google.com/maps?q=Kabukicho,+Shinjuku,+Tokyo&t=k&z=17&output=embed" loading="lazy"></iframe>
+          <div class="caption">Kabukicho, Shinjuku</div>
+        </div>
+        <div class="mini-gallery-item">
+          <iframe src="https://www.google.com/maps?q=Fuunji+Ramen,+Shinjuku,+Tokyo&t=k&z=18&output=embed" loading="lazy"></iframe>
+          <div class="caption">Fuunji Tsukemen</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 13 -->
+    <div class="day-section">
+      <div class="day-header-bar">
+        <div class="day-number">13</div>
+        <div class="day-meta">
+          <h3>Fly Home</h3>
+          <span class="date">Monday, July 6</span>
+        </div>
+        <span class="day-location-chip">Departure</span>
+      </div>
+
+      <div class="activity-card">
+        <div class="activity-card-inner">
+          <div class="activity-card-header">
+            <h4>Narita or Haneda &rarr; Home</h4>
+            <span class="tag tag-travel">Travel</span>
+          </div>
+          <p>Grab one last convenience store onigiri (don't sleep on 7-Eleven in Japan — it's genuinely amazing food), pick up last-minute souvenirs at the airport, and head home with a handmade knife, a sake hangover, and a lot of stories.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- ==================== FOOD HIGHLIGHTS =========================== -->
+<!-- ================================================================ -->
+<div style="max-width: 900px; margin: 0 auto; padding: 40px 24px 20px;">
+  <div style="text-align: center; margin-bottom: 32px;">
+    <h2 class="section-title">Don't Miss These</h2>
+    <p class="section-subtitle">The meals and bites that will haunt your dreams after you get home.</p>
+  </div>
+  <div class="food-grid">
+    <div class="food-item">
+      <span class="food-emoji">&#129385;</span>
+      <h5>Hida Beef Sushi</h5>
+      <p>On a stick, Takayama old town</p>
+    </div>
+    <div class="food-item">
+      <span class="food-emoji">&#128031;</span>
+      <h5>Nodoguro</h5>
+      <p>Blackthroat perch, grilled, Kanazawa</p>
+    </div>
+    <div class="food-item">
+      <span class="food-emoji">&#127843;</span>
+      <h5>Fresh Uni</h5>
+      <p>Tsukiji Outer Market, Tokyo</p>
+    </div>
+    <div class="food-item">
+      <span class="food-emoji">&#127885;</span>
+      <h5>Kawayuka Dining</h5>
+      <p>Riverside platforms, Kyoto summer</p>
+    </div>
+    <div class="food-item">
+      <span class="food-emoji">&#127835;</span>
+      <h5>Tsukemen at Fuunji</h5>
+      <p>Dipping ramen, Shinjuku, Tokyo</p>
+    </div>
+    <div class="food-item">
+      <span class="food-emoji">&#127860;</span>
+      <h5>Omakase Sushi</h5>
+      <p>15-20 pieces, counter seat, Tokyo</p>
+    </div>
+    <div class="food-item">
+      <span class="food-emoji">&#127862;</span>
+      <h5>Fushimi Sake Flight</h5>
+      <p>Morning tastings, Kyoto</p>
+    </div>
+    <div class="food-item">
+      <span class="food-emoji">&#127794;</span>
+      <h5>7-Eleven Egg Sandwich</h5>
+      <p>Seriously. Trust us.</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- ==================== PRACTICAL INFO ============================ -->
+<!-- ================================================================ -->
+<div class="practical-section">
+  <div style="text-align: center;">
+    <h2 class="section-title">The Practical Stuff</h2>
+    <p class="section-subtitle">Everything you need to know before you go.</p>
+  </div>
+
+  <div class="practical-grid">
+    <div class="practical-card">
+      <h4>Getting Around</h4>
+      <ul>
+        <li><strong><a href="https://japanrailpass.net/en/purchase/online/" target="_blank" class="poi-link">JR Pass</a> (14-day):</strong> Absolutely worth it. Covers shinkansen, Haruka Express, JR Hida, and JR lines in Tokyo. ~&yen;50,000/person (~$335 USD).</li>
+        <li><strong>IC Card (Suica/Pasmo):</strong> Load one at any station for subways, buses, and convenience stores.</li>
+        <li><strong><a href="https://www.nouhibus.co.jp/english/" target="_blank" class="poi-link">Nohi Bus</a>:</strong> For Kanazawa &rarr; Shirakawa-go &rarr; Takayama. Book in advance — seats sell out in summer.</li>
+      </ul>
+    </div>
+    <div class="practical-card">
+      <h4>Budget (per couple, excl. flights)</h4>
+      <ul>
+        <li><strong>Hotels (11 nights):</strong> ~$2,200–2,800</li>
+        <li><strong>JR Pass + transit:</strong> ~$700</li>
+        <li><strong>Food:</strong> ~$1,200–1,600 (incl. 2 splurge meals)</li>
+        <li><strong>Workshops + activities:</strong> ~$400–600</li>
+        <li><strong>X Games tickets:</strong> TBD</li>
+        <li><strong>Estimate total:</strong> ~$4,500–5,800 per couple</li>
+      </ul>
+    </div>
+    <div class="practical-card">
+      <h4>Connectivity + Tips</h4>
+      <ul>
+        <li><strong>eSIM:</strong> Get <a href="https://www.ubigi.com/" target="_blank" class="poi-link">Ubigi</a> or <a href="https://www.airalo.com/" target="_blank" class="poi-link">Airalo</a> before you go. Data-only works great.</li>
+        <li><strong>Cash:</strong> Japan is still cash-heavy. 7-Eleven ATMs have the best rate.</li>
+        <li><strong>Translation:</strong> Google Translate camera mode is a lifesaver for menus.</li>
+        <li><strong>Luggage:</strong> Use Yamato Transport (takkyubin) to ship bags between cities. ~&yen;2,000/bag (~$13 USD). Game-changer.</li>
+      </ul>
+    </div>
+    <div class="practical-card">
+      <h4>July Weather</h4>
+      <ul>
+        <li>Hot and humid — expect 28-32&deg;C (82-90&deg;F) in cities.</li>
+        <li>Rainy season typically ends early-mid July. Pack a compact umbrella.</li>
+        <li>Breathable fabrics, sweat towel, drink water constantly.</li>
+        <li>Schedule outdoor stuff for mornings; indoor/AC midday.</li>
+        <li>The Alps (Takayama) will be noticeably cooler.</li>
+      </ul>
+    </div>
+    <div class="practical-card">
+      <h4>Book Ahead</h4>
+      <ul>
+        <li>Knife-making workshop in Kyoto (fills up weeks out)</li>
+        <li>Ryokan in Takayama (especially weekends)</li>
+        <li>Omakase sushi in Tokyo (2-3 weeks ahead)</li>
+        <li>Nohi Bus seats (summer sellout)</li>
+        <li>X Games tickets (as soon as they drop)</li>
+      </ul>
+    </div>
+    <div class="practical-card">
+      <h4>Quick Map: All Hotels</h4>
+      <ul>
+        <li><strong>Kyoto:</strong> Hotel Anteroom or GOOD NATURE HOTEL</li>
+        <li><strong>Kanazawa:</strong> KUMU Kanazawa or Hotel Nikko</li>
+        <li><strong>Takayama:</strong> Oyado Koto no Yume (ryokan)</li>
+        <li><strong>Tokyo:</strong> MUSTARD HOTEL or TRUNK(HOTEL)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- ==================== FOOTER ==================================== -->
+<!-- ================================================================ -->
+<div class="footer">
+  <span class="jp">良い旅を</span>
+  <p>Have a wonderful trip, Melanie.</p>
+</div>
+
+</body>
+</html>
